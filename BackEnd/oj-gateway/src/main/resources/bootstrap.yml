@@ -8,12 +8,8 @@ spring:
       discovery:
         namespace: 9e1a7e70-898e-43f8-9012-3d00a7580e3b
         server-addr: http://localhost:8848
-        username: nacos
-        password: nacosbitoj_8
-        ip: ${HOST_IP}
+
       config:
         namespace: 9e1a7e70-898e-43f8-9012-3d00a7580e3b
         server-addr: http://localhost:8848
         file-extension: yaml
-        username: nacos
-        password: nacosbitoj_8
