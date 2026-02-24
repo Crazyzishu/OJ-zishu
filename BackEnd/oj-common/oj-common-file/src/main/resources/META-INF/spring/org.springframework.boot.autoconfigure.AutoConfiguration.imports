@@ -1,0 +1,3 @@
+org.zishu.common.file.config.OSSConfig
+org.zishu.common.file.service.OSSService
+org.zishu.common.file.config.OSSProperties

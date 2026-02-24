@@ -1,0 +1,2 @@
+org.zishu.common.message.service.AliSmsService
+org.zishu.common.message.config.AliSmsConfig

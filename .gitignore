@@ -1,0 +1,13 @@
+# 前端忽略
+node_modules/
+dist/
+.env
+.DS_Store
+
+# 后端忽略
+__pycache__/
+*.pyc
+venv/
+.env
+.idea/
+.vscode/
